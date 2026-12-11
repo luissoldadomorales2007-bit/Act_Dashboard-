@@ -1,0 +1,122 @@
+﻿<Window x:Class="DashboardStreamer.EventosWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Organizador de Eventos Tech" Height="700" Width="1050"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="0,5,0,0"/>
+            <Setter Property="Padding" Value="6,4"/>
+        </Style>
+    </Window.Resources>
+
+    <!-- Grid: estructura principal -->
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="270"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Cabecera: logo + titulo dinamico -->
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2"
+                    Orientation="Horizontal" Margin="15,10">
+
+            <Image Source="Images/logo.png" Width="56" Height="56"/>
+
+            <StackPanel Margin="15,0,0,0" VerticalAlignment="Center">
+                <TextBlock x:Name="txtTituloEvento"
+                           Text="TechEvent 2026"
+                           FontSize="24" FontWeight="Bold"/>
+                <TextBlock x:Name="txtSubtitulo"
+                           Text="Selecciona una zona para ver su información"
+                           Foreground="Gray"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- StackPanel: menu y formulario -->
+        <StackPanel Grid.Row="1" Grid.Column="0" Margin="15">
+
+            <TextBlock Text="Nombre del evento" FontWeight="Bold"/>
+            <TextBox x:Name="txtNombreEvento" Text="TechEvent 2026" Margin="0,5,0,0" Padding="4"/>
+            <Button Content="Actualizar nombre" Click="btnActualizarNombre_Click"/>
+
+            <TextBlock Text="Zonas del evento" FontWeight="Bold" Margin="0,25,0,0"/>
+            <Button Content="Auditorio" Tag="auditorio" Click="btnZona_Click"/>
+            <Button Content="Taller" Tag="taller" Click="btnZona_Click"/>
+            <Button Content="Networking" Tag="networking" Click="btnZona_Click"/>
+            <Button Content="Expositores" Tag="expositores" Click="btnZona_Click"/>
+
+            <TextBlock Text="Acciones" FontWeight="Bold" Margin="0,25,0,0"/>
+            <Button Content="Más información de la zona" Click="btnInfo_Click"/>
+            <Button Content="Mostrar estadísticas" Click="btnEstadisticas_Click"/>
+        </StackPanel>
+
+        <!-- Plano (Canvas) + detalle de la zona seleccionada -->
+        <Grid Grid.Row="1" Grid.Column="1" Margin="0,15,15,15">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Canvas Grid.Row="0" Background="#EEF3F9">
+            <Image Source="Images/auditorio.png" Width="90"
+                   Canvas.Left="40" Canvas.Top="30"
+                   Tag="auditorio" ToolTip="Auditorio" Cursor="Hand"
+                   MouseLeftButtonDown="Zona_MouseLeftButtonDown"/>
+            <TextBlock Text="Auditorio" FontWeight="Bold"
+                       Canvas.Left="40" Canvas.Top="125"/>
+            <Image Source="Images/taller.png" Width="90"
+                   Canvas.Left="300" Canvas.Top="60"
+                   Tag="taller" ToolTip="Taller" Cursor="Hand"
+                   MouseLeftButtonDown="Zona_MouseLeftButtonDown"/>
+            <TextBlock Text="Taller" FontWeight="Bold"
+                       Canvas.Left="300" Canvas.Top="155"/>
+            <Image Source="Images/networking.png" Width="90"
+                   Canvas.Left="120" Canvas.Top="190"
+                   Tag="networking" ToolTip="Networking" Cursor="Hand"
+                   MouseLeftButtonDown="Zona_MouseLeftButtonDown"/>
+            <TextBlock Text="Networking" FontWeight="Bold"
+                       Canvas.Left="120" Canvas.Top="285"/>
+            <Image Source="Images/expositores.png" Width="90"
+                   Canvas.Left="450" Canvas.Top="170"
+                   Tag="expositores" ToolTip="Expositores" Cursor="Hand"
+                   MouseLeftButtonDown="Zona_MouseLeftButtonDown"/>
+            <TextBlock Text="Expositores" FontWeight="Bold"
+                       Canvas.Left="450" Canvas.Top="265"/>
+            </Canvas>
+
+            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,10,0,0">
+                <Image x:Name="imgZona" Width="80" Height="80"/>
+                <StackPanel Margin="15,0,0,0" VerticalAlignment="Center">
+                    <TextBlock x:Name="txtZonaNombre" FontSize="18" FontWeight="Bold"
+                               Text="Ninguna zona seleccionada"/>
+                    <TextBlock x:Name="txtZonaDescripcion" TextWrapping="Wrap" MaxWidth="480"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+
+        <!-- Pie: patrocinadores + estadisticas -->
+        <StackPanel Grid.Row="2" Grid.ColumnSpan="2"
+                    Orientation="Horizontal" Margin="15,0"
+                    VerticalAlignment="Center">
+
+            <TextBlock Text="Patrocinadores:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <Button Content="Microsoft" Width="100" Margin="0,0,8,0" Tag="https://www.microsoft.com" Click="btnPatrocinador_Click"/>
+            <Button Content="JetBrains" Width="100" Margin="0,0,8,0" Tag="https://www.jetbrains.com" Click="btnPatrocinador_Click"/>
+            <Button Content="GitHub" Width="100" Margin="0,0,8,0" Tag="https://github.com" Click="btnPatrocinador_Click"/>
+
+            <TextBlock x:Name="txtEstadisticas" Margin="30,0,0,0"
+                       VerticalAlignment="Center" FontWeight="SemiBold"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
