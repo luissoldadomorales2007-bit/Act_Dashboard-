@@ -1,6 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\DashboardStreamer"
   ],
+  "SelectedNode": "\\DashboardStreamer\\MainWindow.xaml.cs",
   "PreviewInSolutionExplorer": false
 }

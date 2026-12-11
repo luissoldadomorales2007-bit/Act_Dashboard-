@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\",
+  "WorkspaceRootPath": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DashboardStreamer\\MainWindow.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|c:\\users\\lsmorales\\desktop\\act_dashboard-\\dashboardstreamer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|solutionrelative:dashboardstreamer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DashboardStreamer\\MainWindow.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|c:\\users\\lsmorales\\desktop\\act_dashboard-\\dashboardstreamer\\assemblyinfo.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|solutionrelative:dashboardstreamer\\assemblyinfo.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DashboardStreamer\\App.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|c:\\users\\lsmorales\\desktop\\act_dashboard-\\dashboardstreamer\\mainwindow.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|solutionrelative:dashboardstreamer\\mainwindow.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DashboardStreamer\\App.xaml.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|c:\\users\\lsmorales\\desktop\\act_dashboard-\\dashboardstreamer\\app.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|solutionrelative:dashboardstreamer\\app.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\AssemblyInfo.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DashboardStreamer\\AssemblyInfo.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|c:\\users\\lsmorales\\desktop\\act_dashboard-\\dashboardstreamer\\mainwindow.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3F2A6B1C-8D4E-4A57-9B10-6C2E5D7A1F90}|DashboardStreamer\\DashboardStreamer.csproj|solutionrelative:dashboardstreamer\\mainwindow.xaml||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,71 +35,62 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "DashboardStreamer\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml.cs",
-              "RelativeToolTip": "DashboardStreamer\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:47:52.449Z",
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DashboardStreamer\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml",
+              "RelativeToolTip": "DashboardStreamer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T14:54:46.317Z",
               "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "DashboardStreamer\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\AssemblyInfo.cs",
-              "RelativeToolTip": "DashboardStreamer\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:47:50.341Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml.cs",
-              "RelativeDocumentMoniker": "DashboardStreamer\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml.cs",
-              "RelativeToolTip": "DashboardStreamer\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:47:49.251Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml",
-              "RelativeDocumentMoniker": "DashboardStreamer\\App.xaml",
-              "ToolTip": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\App.xaml",
-              "RelativeToolTip": "DashboardStreamer\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T09:47:47.772Z",
-              "EditorCaption": "",
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DashboardStreamer\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DashboardStreamer\\MainWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:47:52.449Z",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DashboardStreamer\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\AssemblyInfo.cs",
+              "RelativeToolTip": "DashboardStreamer\\AssemblyInfo.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:47:50.341Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\App.xaml",
+              "RelativeDocumentMoniker": "DashboardStreamer\\App.xaml",
+              "ToolTip": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\App.xaml",
+              "RelativeToolTip": "DashboardStreamer\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T09:47:47.772Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml",
               "RelativeDocumentMoniker": "DashboardStreamer\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\josem\\Desktop\\DashboardStreamer\\DashboardStreamer\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lsmorales\\Desktop\\Act_Dashboard-\\DashboardStreamer\\MainWindow.xaml",
               "RelativeToolTip": "DashboardStreamer\\MainWindow.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-11T09:47:45.482Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]
